@@ -12,6 +12,8 @@ python -m http.server 8000
 
 Then navigate to <http://localhost:8000> to start playing.
 
+If you're using the hosted container environment, expose the server by opening the **Ports** panel in the left sidebar, adding port `8000`, and selecting **Open in Browser**. (Some interfaces label this action as "Open Port 8000".)
+
 ## Features
 
 - Fully interactive board with move highlighting and last-move tracking.
