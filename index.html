@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Roshan Chess</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Roshan Chess Arena</h1>
+      <p class="tagline">Play chess in your browser against a friend or a crafty computer opponent.</p>
+    </header>
+    <main class="layout">
+      <section class="board-panel">
+        <div id="board" class="board" aria-label="Chess board" role="grid"></div>
+        <div class="board-labels">
+          <div class="files" aria-hidden="true"></div>
+          <div class="ranks" aria-hidden="true"></div>
+        </div>
+      </section>
+      <aside class="sidebar">
+        <section class="controls" aria-label="Game Controls">
+          <button id="newGame" type="button">New Game</button>
+          <label class="control">
+            <span>Play as</span>
+            <select id="playerSide">
+              <option value="white">White</option>
+              <option value="black">Black</option>
+            </select>
+          </label>
+          <label class="control checkbox">
+            <input id="aiToggle" type="checkbox" checked />
+            <span>Play vs. Computer</span>
+          </label>
+          <label class="control">
+            <span>Computer difficulty</span>
+            <input id="depth" type="range" min="1" max="3" value="2" />
+            <span class="depth-value" id="depthValue">Level 2</span>
+          </label>
+        </section>
+        <section class="status" aria-live="polite">
+          <h2>Status</h2>
+          <p id="statusMessage">White to move.</p>
+          <p id="turnMessage">Game in progress.</p>
+        </section>
+        <section class="moves" aria-label="Move history">
+          <h2>Moves</h2>
+          <ol id="moveList" class="move-list"></ol>
+        </section>
+        <section class="tips">
+          <h2>Tips</h2>
+          <ul>
+            <li>Click a piece to view its legal moves.</li>
+            <li>Enable "Play vs. Computer" to challenge our built-in engine.</li>
+            <li>Change the slider to make the computer think deeper.</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+    <footer class="page-footer">
+      <p>Crafted with ♥ for strategic minds.</p>
+    </footer>
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
